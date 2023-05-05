@@ -1,5 +1,3 @@
-![Enviroment variable file content Preview](https://raw.githubusercontent.com/nicokempe/docker-deploy-agent/main/.github/dda-env-preview.png)
-
 | **Variable**      | **Description**                                                                                               | **Default value**                 |
 |-------------------|---------------------------------------------------------------------------------------------------------------|-----------------------------------|
 | GITHUB_TOKEN      | Your GitHub Personal Access Token, which is required to access the GitHub API. → [Here is a guide](https://github.com/nicokempe/docker-deploy-agent/wiki/Prerequisites#creating-a-github-personal-access-token)             | your_github_personal_access_token |
